@@ -1,26 +1,31 @@
-# 🖥️ Shell & Bash Fundamentals
+# 🛡️ Aegis AI Lab
 
-**Repositório de estudos sobre fundamentos de Shell, Bash e comandos de terminal.**
+**Laboratório experimental dedicado à exploração de Inteligência Artificial, desenvolvimento de software e automação.**
 
 ## 📌 Sobre o projeto
 
-Este repositório reúne anotações, fundamentos e exemplos práticos desenvolvidos durante meus estudos de Shell e Bash.
+O Aegis AI Lab é um projeto pessoal iniciado com o propósito de explorar possibilidades de aplicação de Inteligência Artificial no desenvolvimento de software.
 
-O objetivo é compreender o funcionamento do terminal, conhecer comandos essenciais e desenvolver habilidades para interagir com sistemas operacionais por meio de linhas de comando.
-
-O conteúdo é organizado para facilitar a consulta, revisão e aplicação prática dos conhecimentos adquiridos.
+A proposta é construir um espaço para experimentação, aprendizado e desenvolvimento de soluções, investigando como ferramentas e recursos de IA podem contribuir para resolver problemas reais.
 
 ## 🎯 Objetivos
 
-- Compreender os fundamentos de Shell e Bash.
-- Conhecer e praticar comandos de terminal.
-- Desenvolver familiaridade com ambientes de linha de comando.
-- Aprender a executar comandos e scripts.
-- Organizar conhecimentos técnicos em documentação.
-- Explorar possibilidades de automação de tarefas.
+- Explorar aplicações práticas de Inteligência Artificial.
+- Experimentar ferramentas e tecnologias relacionadas à IA.
+- Investigar possibilidades de automação.
+- Desenvolver protótipos e provas de conceito.
+- Documentar aprendizados e experimentos.
 
-## 📚 Conteúdo do repositório
+## 🚧 Status do projeto
 
-### 1. Fundamentos
+<escape>**Em estágio inicial — projeto ainda não implementado.**</escape>
 
-Conceitos introdutórios sobre Shell e Bash, funcionamento do
+O repositório está sendo preparado para receber os primeiros experimentos e futuras implementações.
+
+## 🧭 Visão
+
+Transformar o Aegis AI Lab em um ambiente de experimentação contínua, onde ideias possam evoluir para protótipos e soluções funcionais.
+
+---
+
+**Projeto pessoal de estudos e experimentação.**
